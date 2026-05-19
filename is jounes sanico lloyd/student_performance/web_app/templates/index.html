@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Student Performance Demo</title>
+  </head>
+  <body>
+    <h1>Student Performance — Web Demo</h1>
+    <p>Upload a semicolon-separated CSV with the original dataset columns (example: <code>student-mat.csv</code>).</p>
+    <form action="/predict" method="post" enctype="multipart/form-data">
+      <input type="file" name="file" accept=".csv" />
+      <button type="submit">Predict</button>
+    </form>
+    <p>After upload, a CSV with a new column <strong>predicted_G3</strong> will be returned.</p>
+  </body>
+</html>
